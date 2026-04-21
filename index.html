@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="FLINGBOT DYNAMICS PROPHET - Interactive Real-Time Dynamic Manipulation Trajectory Prediction & Multi-Algorithm Throw-to-Place Racing Arena" />
+    <meta name="keywords" content="robotics, dynamics, trajectory prediction, machine learning, physics simulation, PBD, neural networks" />
+    <title>FLINGBOT DYNAMICS PROPHET | Delby AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Inter', sans-serif;
+        background: #0a0a0a;
+        color: #ffffff;
+      }
+
+      #root {
+        width: 100%;
+        min-height: 100vh;
+      }
+
+      /* Loading screen */
+      .loading-screen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(180deg, #0a0a0a 0%, #1a1a2e 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+
+      .loading-logo {
+        font-size: 3rem;
+        animation: pulse 2s ease-in-out infinite;
+      }
+
+      .loading-text {
+        margin-top: 1rem;
+        font-size: 1.5rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #00ff88 0%, #00aaff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .loading-spinner {
+        margin-top: 2rem;
+        width: 50px;
+        height: 50px;
+        border: 4px solid rgba(255, 255, 255, 0.1);
+        border-top-color: #00ff88;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.1); opacity: 0.8; }
+      }
+
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+
+      .loading-status {
+        margin-top: 1rem;
+        font-size: 0.9rem;
+        color: #666;
+      }
+    </style>
+    <script type="module" crossorigin src="/demo-flingbot-dynamics-prophet-interactive-re/assets/index-CyJndBVO.js"></script>
+    <link rel="stylesheet" crossorigin href="/demo-flingbot-dynamics-prophet-interactive-re/assets/index-BUEfVbSr.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="loading-screen">
+        <div class="loading-logo">⚡</div>
+        <div class="loading-text">FLINGBOT DYNAMICS PROPHET</div>
+        <div class="loading-spinner"></div>
+        <div class="loading-status">Initializing physics engines...</div>
+      </div>
+    </div>
+  </body>
+</html>
